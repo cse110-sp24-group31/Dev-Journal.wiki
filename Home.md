@@ -6,30 +6,6 @@ Welcome to the **Developer Journal** wiki!
 
 Developer Journal is a comprehensive tool designed to help developers keep track of their projects, tasks, and progress. The tool features a sleek UI with functionalities to add, view, edit, and delete projects and tasks. It also includes a calendar to manage tasks efficiently.
 
----
-
-# Pages
-
-### 1. [Home](Home)
-- Overview of the Developer Journal project.
-
-### 2. [Setup](Setup)
-- Instructions on how to set up the project locally.
-
-### 3. [Features](Features)
-- Detailed description of the features of the Developer Journal.
-
-### 4. [Usage](Usage)
-- How to use the Developer Journal effectively.
-
-### 5. [Contributing](Contributing)
-- Guidelines for contributing to the project.
-
-### 6. [License](License)
-- Information about the project's license.
-
----
-
 # Setup
 
 ### Prerequisites
